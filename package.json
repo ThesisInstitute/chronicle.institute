@@ -11,21 +11,21 @@
   },
   "dependencies": {
     "@noble/ed25519": "^2.3.0",
-    "@tabler/icons-react": "^3.36.0",
-    "next": "^16.2.6",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "@tabler/icons-react": "^3.62.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.0",
-    "@types/node": "^25.9.1",
-    "@types/react": "^19.2.15",
-    "@types/react-dom": "^19.2.3",
-    "fast-check": "^4.10.2",
-    "postcss": "^8.5.15",
-    "prettier": "^3.8.3",
-    "tailwindcss": "^4.3.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^25.9.13",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "fast-check": "^4.11.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.7"
+    "vitest": "^4.1.12"
   }
 }
